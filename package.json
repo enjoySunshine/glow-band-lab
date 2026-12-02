@@ -1,0 +1,23 @@
+{
+  "name": "glow-band-lab",
+  "version": "1.0.1",
+  "description": "Glow band layout",
+  "main": "index.js",
+  "scripts": {
+    "test": "tape test.js"
+  },
+  "keywords": [
+    "turf",
+    "geojson",
+    "jenks",
+    "classification",
+    "geojson"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tape": "^3.5.0"
+  },
+  "dependencies": {
+    "simple-statistics": "^0.9.0"
+  }
+}
